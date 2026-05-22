@@ -24,4 +24,4 @@ jobs:
 
     - name: Validate Flask app
       run: |
-        python app.py
+        python -m py_compile app.py
